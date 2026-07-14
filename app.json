@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "Vyra",
+    "slug": "vyra",
+    "scheme": "vyra",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "icon": "./assets/icon.png",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.vyra.app",
+      "buildNumber": "1"
+    },
+    "android": {
+      "package": "com.vyra.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#120B22",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Vyra needs access to your photos so you can share posts."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#120B22",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
